@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Components</string>
+    <string name="edit_text_default">Титова Алина Львовна ПИз-231</string>
+    <string name="edit_text_hint">Введите имя, фамилию и группу</string>
+    <string name="app_icon_description">Иконка приложения</string>
+    <string name="ok_button">ОК</string>
+    <string name="ok_toast">Данные сохранены</string>
+</resources>

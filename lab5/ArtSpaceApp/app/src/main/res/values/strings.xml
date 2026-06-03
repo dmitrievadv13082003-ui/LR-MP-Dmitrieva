@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">ArtSpaceApp</string>
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+
+    <string name="artwork_title_mountains">Mountain Morning</string>
+    <string name="artwork_artist_mountains">A. Titova</string>
+    <string name="artwork_title_sunset">Warm Sunset</string>
+    <string name="artwork_artist_sunset">V. Lee</string>
+    <string name="artwork_title_city">City Rhythm</string>
+    <string name="artwork_artist_city">N. Volkov</string>
+    <string name="artwork_title_forest">Quiet Forest</string>
+    <string name="artwork_artist_forest">M. Sokolova</string>
+</resources>

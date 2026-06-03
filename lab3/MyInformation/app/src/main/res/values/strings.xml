@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">My Information</string>
+    <string name="full_name">Титова Алина Львовна</string>
+    <string name="student_title">Студент группы ПИз-231</string>
+    <string name="phone_info">+7 (000) 000-00-00</string>
+    <string name="social_info">@compose_student</string>
+    <string name="email_info">student@example.com</string>
+</resources>
